@@ -1,0 +1,40 @@
+%pattern {
+  display: flex;
+  flex-direction: column;
+}
+
+.wrapper {
+  @extend %pattern;
+  align-items: center;
+}
+
+.dataCount {
+  @extend %pattern;
+  gap: 0.5rem;
+
+  padding: 0.5rem 1.25rem;
+  background-color: #1e2939; //50
+  border-radius: 0.75rem;
+}
+
+.wrapContent {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5rem;
+
+  margin-top: 5rem;
+}
+
+.usersCard {
+  @extend %pattern;
+  gap: 0.625rem;
+
+  border: 1px solid oklch(87.9% 0.169 91.605);
+  border-radius: 1rem;
+
+  background-color: oklch(58.404% 0.23038 277.374 / 0.5);
+
+  padding: 1.25rem;
+  width: 15rem;
+}

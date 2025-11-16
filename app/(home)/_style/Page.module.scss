@@ -1,0 +1,26 @@
+%pattern {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wrapper {
+  padding: 2.5rem;
+}
+.wrapSearch {
+  @extend %pattern;
+  gap: 1.25rem;
+
+  padding: 1.25rem;
+}
+.wrapError {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.content {
+  @extend %pattern;
+
+  margin-top: 2.5rem;
+}
